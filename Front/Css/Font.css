@@ -1,0 +1,13 @@
+@font-face {
+	font-family: 'dana';
+	font-style: normal;
+	font-weight: normal;
+	src: url('../font/Webfonts/woff2/Dana-Regular.woff2') format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url('../font/Webfonts/woff/Dana-Regular.woff') format('woff');  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+}
+
+*{
+
+font-family: dana;
+
+}
